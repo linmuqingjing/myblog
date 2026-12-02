@@ -1,4 +1,4 @@
-baseURL: "/"
+baseURL: "https://linmu.org/"
 title: "林木清净 (Qinglin)"
 theme: ["PaperMod"]
 defaultContentLanguage: "zh"
