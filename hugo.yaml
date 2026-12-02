@@ -1,0 +1,26 @@
+baseURL: "https://qinglin.org/"
+title: "林木清净 (Qinglin)"
+theme: ["PaperMod"]
+defaultContentLanguage: "zh"
+defaultContentLanguageInSubdir: true
+
+languages:
+  zh:
+    label: "中文"
+    locale: "zh-CN"
+    weight: 1
+    contentDir: "content/zh"
+  en:
+    label: "English"
+    locale: "en-US"
+    weight: 2
+    contentDir: "content/en"
+
+params:
+  defaultTheme: "auto"
+  ShowLanguageSelector: true
+  ShowReadingTime: true
+
+  homeInfoParams:
+    Title: "林木清净"
+    Content: "理论、思想与写作"
