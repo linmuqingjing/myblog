@@ -1,5 +1,5 @@
-baseURL: "https://linmu.org/"
-title: "林木清净 (Qinglin)"
+baseURL: "/"
+title: "林木清净 (linmuqingjing)"
 theme: ["PaperMod"]
 defaultContentLanguage: "zh"
 defaultContentLanguageInSubdir: true
@@ -10,17 +10,37 @@ languages:
     locale: "zh-CN"
     weight: 1
     contentDir: "content/zh"
+    menu:
+      main:
+        - identifier: home
+          name: 首页
+          url: /zh/
+          weight: 10
+        - identifier: posts
+          name: 文章
+          url: /zh/posts/
+          weight: 20
   en:
     label: "English"
     locale: "en-US"
     weight: 2
     contentDir: "content/en"
+    menu:
+      main:
+        - identifier: home
+          name: Home
+          url: /en/
+          weight: 10
+        - identifier: posts
+          name: Posts
+          url: /en/posts/
+          weight: 20
 
 params:
   defaultTheme: "auto"
   ShowLanguageSelector: true
   ShowReadingTime: true
-
-  homeInfoParams:
-    Title: "林木清净"
-    Content: "理论、思想与写作"
+  mainSections: ["posts"]
+  socialIcons:
+    - name: email
+      url: "mailto:hello@linmu.org"

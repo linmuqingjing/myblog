@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
   <channel>
-    <title>林木清净 (Qinglin)</title>
-    <link>http://localhost:1313/zh/</link>
-    <description>Recent content on 林木清净 (Qinglin)</description>
+    <title>林木清净 (linmuqingjing)</title>
+    <link>//localhost:1313/zh/</link>
+    <description>Recent content on 林木清净 (linmuqingjing)</description>
     <generator>Hugo</generator>
     <language>zh-CN</language>
-    <atom:link href="http://localhost:1313/zh/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Wed, 02 Dec 2026 21:40:39 +0800</lastBuildDate>
+    <atom:link href="//localhost:1313/zh/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Test Article</title>
+      <link>//localhost:1313/zh/posts/test-article/</link>
+      <pubDate>Wed, 02 Dec 2026 21:40:39 +0800</pubDate>
+      <guid>//localhost:1313/zh/posts/test-article/</guid>
+      <description>&lt;p&gt;我最先想弄明白一件最根本的：
+如果抛开所有经文、典故、别人定下的说法，单单从你说的，关于生命本身来看 —— 痛苦到底是从哪里生出来的？不是别人总结的 “执念”“无明” 这种现成词，就是实实在在，人活着，为什么一定会有苦？&lt;/p&gt;</description>
+    </item>
   </channel>
 </rss>
